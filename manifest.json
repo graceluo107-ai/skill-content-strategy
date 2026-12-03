@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "generated": "2026-12-03",
+  "repository": "graceluo107-ai/skill-content-strategy",
+  "skills": [
+    {
+      "folder": "content-strategy",
+      "name": "content-strategy",
+      "description": "When the user wants to plan a content strategy, decide what content to create, or figure out what topics to cover. Also use when the user mentions \"content strategy,\" \"what should I write about,\" \"content ideas,\" \"blog strategy,\" \"topic clusters,\" \"content planning,\" \"editorial calendar,\" \"content marketing,\" \"content roadmap,\" \"what content should I create,\" \"blog topics,\" \"content pillars,\" or \"I don't know what to write.\" Use this whenever someone needs help deciding what content to produce, not just writing it. For writing individual pieces, see copywriting. For SEO-specific audits, see seo-audit. For social media content specifically, see social.",
+      "files": [
+        {
+          "path": "evals/evals.json",
+          "bytes": 10190,
+          "sha256": "10167e7125ee77cbabe4f03953750dd99ea147f7461027fdbb0cf8e089e5506d"
+        },
+        {
+          "path": "references/content-distribution.md",
+          "bytes": 5576,
+          "sha256": "1861a1aab0627ab29c279000879a9889242da1ba85e677acdc759c66a6241778"
+        },
+        {
+          "path": "references/headless-cms.md",
+          "bytes": 8583,
+          "sha256": "efc796ae9596d1efcb876683db2d9b7c10c83e76e1cb69e527097907d5b4fc3f"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 19387,
+          "sha256": "5e74201646b8ae0b7ddfd2f4a4a14149096f490667b32bcb9e3a35e7326d88b0"
+        },
+        {
+          "path": "UPSTREAM-LICENSE.txt",
+          "bytes": 1069,
+          "sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591"
+        }
+      ],
+      "licenses": [
+        "UPSTREAM-LICENSE.txt"
+      ]
+    }
+  ]
+}
